@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+html{scroll-behavior:smooth;}
+body{
+  background:#0f172a;
+  color:#fff;
+  overflow-x:hidden;
+}
+
+.navbar{
+  background:#111827!important;
+  box-shadow:0 6px 20px rgba(0,0,0,.25);
+}
+
+.navbar-brand{
+  color:#3b82f6!important;
+  font-size:30px;
+  font-weight:700;
+}
+
+.nav-link{
+  color:#d1d5db!important;
+  font-weight:500;
+}
+
+.nav-link:hover{
+  color:#60a5fa!important;
+}
+
+.card{
+  background:#1e293b;
+  color:#fff;
+  border:none;
+  border-radius:18px;
+  box-shadow:0 10px 25px rgba(0,0,0,.25);
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+.card h1,.card h2,.card h3,.card h4,.card h5,.card h6,
+.card p,.card span,.card label,.card strong,.card li{
+  color:#fff;
+}
+
+.text-secondary{
+  color:#cbd5e1!important;
+}
+
+.form-control,
+.form-select,
+textarea{
+  background:#273449!important;
+  color:#fff!important;
+  border:1px solid #475569!important;
+  border-radius:10px;
+}
+
+.form-control::placeholder,
+textarea::placeholder{
+  color:#cbd5e1!important;
+  opacity:1;
+}
+
+.form-control:focus,
+.form-select:focus,
+textarea:focus{
+  background:#273449!important;
+  color:#fff!important;
+  border-color:#3b82f6!important;
+  box-shadow:0 0 0 .2rem rgba(59,130,246,.25)!important;
+}
+
+.form-select option{
+  background:#273449;
+  color:#fff;
+}
+
+.search-box{
+  background:#fff;
+  border-radius:20px;
+  padding:25px;
+  box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.search-box .form-control{
+  background:#f8fafc!important;
+  color:#111827!important;
+}
+
+.search-box .form-control::placeholder{
+  color:#6b7280!important;
+}
+
+.btn{
+  border-radius:10px;
+  transition:.3s;
+  font-weight:600;
+}
+
+.btn:hover{
+  transform:translateY(-2px);
+}
+
+.job-type{
+  display:inline-block;
+  padding:7px 14px;
+  border-radius:20px;
+  background:#dbeafe;
+  color:#2563eb;
+  font-weight:600;
+}
+
+.stat-card{
+  min-height:220px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+footer{
+  background:#111827;
+  color:#fff;
+  padding:40px 0;
+  margin-top:60px;
+}
+
+.fade-up{
+  animation:fadeUp .6s ease;
+}
+
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(25px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+@media(max-width:768px){
+.hero h1{font-size:38px;}
+.navbar-brand{font-size:24px;}
+}

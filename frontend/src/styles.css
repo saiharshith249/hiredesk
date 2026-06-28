@@ -1,0 +1,116 @@
+body{
+    background:#0f172a;
+    color:white;
+    font-family:'Segoe UI',sans-serif;
+}
+
+a{
+    text-decoration:none;
+}
+
+.navbar{
+    background:#111827 !important;
+}
+
+.job-card{
+    background:#1e293b;
+    border-radius:15px;
+    padding:20px;
+    margin-bottom:20px;
+    transition:.3s;
+    border:1px solid #334155;
+}
+
+.job-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 30px rgba(0,0,0,.4);
+}
+
+.btn-primary{
+    background:#2563eb;
+    border:none;
+}
+
+.btn-primary:hover{
+    background:#1d4ed8;
+}
+
+.form-control{
+    background:#1e293b;
+    color:white;
+    border:1px solid #334155;
+}
+
+.form-control:focus{
+    background:#1e293b;
+    color:white;
+    border-color:#2563eb;
+    box-shadow:none;
+}
+
+.card{
+    background:#1e293b;
+    border:none;
+    color:white;
+}
+
+.badge{
+    font-size:13px;
+}
+.display-3{
+    color:white;
+}
+
+.lead{
+    color:#94a3b8;
+}
+
+.btn-outline-light{
+    border:2px solid white;
+}
+
+.btn-outline-light:hover{
+    background:white;
+    color:#111827;
+}
+
+img{
+    border-radius:20px;
+}
+.card{
+
+border-radius:18px;
+
+border:none;
+
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+}
+
+.card:hover{
+
+transform:translateY(-4px);
+
+transition:.3s;
+
+}
+
+.badge{
+
+padding:10px 15px;
+
+font-size:13px;
+
+}
+
+.form-control,.form-select{
+
+border-radius:12px;
+
+}
+
+.btn{
+
+border-radius:10px;
+
+}

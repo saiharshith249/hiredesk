@@ -1,0 +1,128 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+body{
+    background:#f4f7fc;
+}
+
+/* Navbar */
+
+.navbar{
+
+background:white!important;
+
+}
+
+.navbar-brand{
+
+font-size:30px;
+
+font-weight:700;
+
+}
+
+.nav-link{
+
+font-weight:500;
+
+margin-right:10px;
+
+}
+
+.nav-link:hover{
+
+color:#0d6efd!important;
+
+}
+
+.btn{
+
+border-radius:8px;
+
+padding:8px 18px;
+
+transition:.3s;
+
+}
+
+.btn:hover{
+
+transform:translateY(-2px);
+
+}
+
+.form-control{
+
+border-radius:10px;
+
+}
+
+.card{
+
+border:none;
+
+border-radius:18px;
+
+box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+transition:.3s;
+
+}
+
+.card:hover{
+
+transform:translateY(-6px);
+
+box-shadow:0 20px 40px rgba(0,0,0,.12);
+
+}
+.badge{
+
+padding:8px 14px;
+
+border-radius:20px;
+
+font-size:13px;
+
+}
+
+.card hr{
+
+opacity:.15;
+
+}

@@ -181,7 +181,7 @@ https://github.com/saiharshith249
 
 ## ⭐ Project Highlights
 
-* Full Stack Development
+* Full Stack Developmen
 * REST API Integration
 * JWT Authentication
 * CRUD Operations

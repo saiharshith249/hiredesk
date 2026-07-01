@@ -54,7 +54,7 @@ function Login() {
                 </h2>
 
                 <p className="text-secondary">
-                  Login to continue
+                  Login to start
                 </p>
 
               </div>
